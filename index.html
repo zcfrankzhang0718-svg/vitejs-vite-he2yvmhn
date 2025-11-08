@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Among Us Multiplayer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Join screen -->
+    <div id="joinScreen">
+      <h1>Join the Game</h1>
+      <input type="text" id="playerName" placeholder="Enter your name" />
+      <button id="joinBtn">Join Game</button>
+    </div>
+
+    <!-- Game canvas -->
+    <canvas id="gameCanvas" width="1200" height="800" style="display:none;"></canvas>
+
+    <!-- Action buttons -->
+    <div id="buttons" style="display:none;">
+      <button id="actionKill">Kill (X)</button>
+      <button id="actionSabotage">Sabotage (Z)</button>
+      <button id="actionTask">Task (T)</button>
+      <button id="actionVent">Vent (V)</button>
+      <button id="actionRevive">Revive (R)</button>
+    </div>
+
+    <!-- Socket.IO and main.js -->
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
